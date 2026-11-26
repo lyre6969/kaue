@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Taverna Medieval</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <a class="crest" href="#inicio" aria-label="Início"><img src="./img/logo nav bar.png" alt="" /></a>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="principal">
+    <span></span><span></span><span></span><span class="sr-only">Abrir menu</span>
+  </button>
+  <nav id="principal">
+    <a href="#taverna">Taverna</a>
+    <a href="#cardapio">Cardápio</a>
+    <a href="#reservas">Reservas</a>
+    <a href="#contatos">Contatos</a>
+  </nav>
+</header>
+
+<main>
+    <section id="inicio" class="hero">
+      <div class="hero-shade"></div>
+      <img class="hero-logo" src="./img/logo taverna.png" alt="Taverna Medieval" />
+      <a class="scroll-cue" href="#taverna">Adentre a Taverna</a>
+    </section>
+
+ <section id="taverna" class="wood-section about">
+  <div class="section-inner">
+    <div class="section-title">
+      <img src="./img/textura madeira borda.jpeg" alt="" />
+      <h2>Sobre a Taverna</h2>
+    </div>
+    <div class="intro light">
+      <h3>Saudações, nobres viajantes!</h3>
+      <p>Adentrem a Taverna Medieval e embarquem em uma viagem por seis ambientes que combinam gastronomia, história e fantasia.</p>
+    </div>
+      <div class="story-grid">
+        <article><img src="./img/masmorra.png" alt="Masmorra" loading="lazy" /><div><h3>Masmorra</h3><p>Um cenário imersivo criado para transformar cada encontro em uma aventura memorável, entre sabores, histórias e detalhes de outro tempo.</p></div></article>
+        <article><img src="./img/Interno — Histórico.png" alt="Interno — Histórico" loading="lazy" /><div><h3>Interno — Histórico</h3><p>Um cenário imersivo criado para transformar cada encontro em uma aventura memorável, entre sabores, histórias e detalhes de outro tempo.</p></div></article>
+        <article><img src="./img/Barco Viking.png" alt="Barco Viking" loading="lazy" /><div><h3>Barco Viking</h3><p>Um cenário imersivo criado para transformar cada encontro em uma aventura memorável, entre sabores, histórias e detalhes de outro tempo.</p></div></article>
+        <article><img src="./img/Área Nórdica.png" alt="Área Nórdica" loading="lazy" /><div><h3>Área Nórdica</h3><p>Um cenário imersivo criado para transformar cada encontro em uma aventura memorável, entre sabores, histórias e detalhes de outro tempo.</p></div></article>
+        <article><img src="./img/mercado - tendas.png" alt="Mercado — Tendas" loading="lazy" /><div><h3>Mercado — Tendas</h3><p>Um cenário imersivo criado para transformar cada encontro em uma aventura memorável, entre sabores, histórias e detalhes de outro tempo.</p></div></article>
+        <article><img src="./img/Casa da Bruxa.png" alt="Casa da Bruxa" loading="lazy" /><div><h3>Casa da Bruxa</h3><p>Um cenário imersivo criado para transformar cada encontro em uma aventura memorável, entre sabores, histórias e detalhes de outro tempo.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cardapio" class="wood-section menu-section">
+    <div class="section-inner">
+      <div class="section-title"><img src="./img/textura madeira borda.jpeg" alt="" /><h2>Cardápio</h2></div>
+      <div class="intro light">
+        <h3>Saudações, nobres viajantes!</h3>
+        <p>Sejam bem-vindos ao nosso grimório de sabores! Aqui estão reunidas as iguarias preparadas por nossos cozinheiros para um verdadeiro banquete medieval.</p>
+        <p>Explore nossas especialidades, descubra novos sabores e escolha as delícias que acompanharão sua jornada.</p>
+      </div>
+
+      <div class="menu-book">
+        <div class="menu-category is-open">
+          <button class="category-trigger" aria-expanded="true" aria-controls="menu-hamburgueres"><span>Hambúrgueres</span><span class="chevron" aria-hidden="true"></span></button>
+          <div id="menu-hamburgueres" class="category-items"><div class="items-grid">
+            <article class="menu-item"><img src="./img/parma.jpg" alt="O Templário de Parma" loading="lazy" /><div class="item-copy"><h4>O Templário de Parma</h4><p>Burger 120g de carne, presunto cru italiano, queijo Caccio Cavalo, rúcula e raspas de limão siciliano no pão brioche.</p><strong>R$ 51,00</strong></div></article>
+            <article class="menu-item"><img src="./img/Altair.jpg" alt="Altair" loading="lazy" /><div class="item-copy"><h4>Altair</h4><p>Hambúrguer bovino (180g), cream cheese, maionese da casa, bacon e mandioquinha palha no pão de brioche.</p><strong>R$ 51,00</strong></div></article>
+            <article class="menu-item"><img src="./img/Ragnarök.jpg" alt="Ragnarök" loading="lazy" /><div class="item-copy"><h4>Ragnarök</h4><p>Hambúrguer bovino (180g), cheddar empanado, bacon crocante, queijo prato, relish de pepino e maionese da casa no pão australiano.</p><strong>R$ 64,00</strong></div></article>
+            <article class="menu-item"><img src="./img/Escolha do taberneiro.jpg" alt="Escolha do taberneiro" loading="lazy" /><div class="item-copy"><h4>Escolha do taberneiro</h4><p>Hambúrguer bovino (180g), bacon e fondue de queijo no pão de brioche.</p><strong>R$ 64,00</strong></div></article>
+            <article class="menu-item"><img src="./img/A Sacerdotisa.jpg" alt="A Sacerdotisa" loading="lazy" /><div class="item-copy"><h4>A Sacerdotisa</h4><p>Burger de frango (160g), cream cheese, cebola crispy, alface americana e raspas de limão no pão brioche. Acompanha chips e maionese verde.</p><strong>R$ 64,00</strong></div></article>
+          </div></div>
+        </div>
+
+        <div class="menu-category">
+          <button class="category-trigger" aria-expanded="false" aria-controls="menu-lanches"><span>Lanches</span><span class="chevron" aria-hidden="true"></span></button>
+          <div id="menu-lanches" class="category-items"><div class="items-grid">
+            <article class="menu-item"><img src="./img/Cheese Steak Jimmy’s.jpg" alt="Cheese Steak Jimmy’s" loading="lazy" /><div class="item-copy"><h4>Cheese Steak Jimmy’s</h4><p>Tiras de carne, queijo derretido, cebola caramelizada e molho da casa na baguete.</p><strong>R$ 56,00</strong></div></article>
+            <article class="menu-item"><img src="./img/Camponesa simples.jpg" alt="Camponesa simples" loading="lazy" /><div class="item-copy"><h4>Camponesa simples</h4><p>Pernil desfiado e salada de repolho roxo com maionese na baguete. Acompanha picles.</p><strong>R$ 41,00</strong></div></article>
+            <article class="menu-item"><img src="./img/Clã Uppsala.jpg" alt="Clã Uppsala" loading="lazy" /><div class="item-copy"><h4>Clã Uppsala</h4><p>Salsicha Frankfurter, relish de pimentão vermelho, rúcula e relish de pepino na baguete de parmesão.</p><strong>R$ 39,00</strong></div></article>
+            <article class="menu-item"><img src="./img/Clã Skjoldungs.jpg" alt="Clã Skjoldungs" loading="lazy" /><div class="item-copy"><h4>Clã Skjoldungs</h4><p>Salsicha Frankfurter, cream cheese, alho-poró crispy, jalapeño e honey mustard na baguete de parmesão.</p><strong>R$ 41,00</strong></div></article>
+            <article class="menu-item"><img src="./img/Clã Ivarines.jpg" alt="Clã Ivarines" loading="lazy" /><div class="item-copy"><h4>Clã Ivarines</h4><p>Salsicha Frankfurter, presunto cru italiano, rúcula, aceto balsâmico, raspas de limão e honey mustard.</p><strong>R$ 43,00</strong></div></article>
+          </div></div>
+        </div>
+
+        <div class="menu-category">
+          <button class="category-trigger" aria-expanded="false" aria-controls="menu-bebidas"><span>Bebidas</span><span class="chevron" aria-hidden="true"></span></button>
+          <div id="menu-bebidas" class="category-items"><div class="items-grid">
+            <article class="menu-item"><img src="./img/Soda Italiana.jpg" alt="Soda Italiana" loading="lazy" /><div class="item-copy"><h4>Soda Italiana</h4><p>Sabores maçã verde, morango, tangerina, framboesa e manga.</p><strong>R$ 19,00</strong></div></article>
+            <article class="menu-item"><img src="./img/Caipirinha de Hidromel.jpg" alt="Caipirinha de Hidromel" loading="lazy" /><div class="item-copy"><h4>Caipirinha de Hidromel</h4><p>Caipirinha de hidromel suave com frutas da estação.</p><strong>R$ 31,00</strong></div></article>
+            <article class="menu-item"><img src="./img/Poção de Vida.jpg" alt="Poção de Vida" loading="lazy" /><div class="item-copy"><h4>Poção de Vida</h4><p>Vodka, sake, hibisco, limão e Aperol.</p><strong>R$ 32,00</strong></div></article>
+            <article class="menu-item"><img src="./img/Limoncello Druídico.jpg" alt="Limoncello Druídico" loading="lazy" /><div class="item-copy"><h4>Limoncello Druídico</h4><p>Vodka, limoncello, flor de sabugueiro, manjericão e absinto.</p><strong>R$ 33,00</strong></div></article>
+          </div></div>
+        </div>
+
+        <div class="menu-category">
+          <button class="category-trigger" aria-expanded="false" aria-controls="menu-sobremesas"><span>Sobremesas</span><span class="chevron" aria-hidden="true"></span></button>
+          <div id="menu-sobremesas" class="category-items"><div class="items-grid">
+            <article class="menu-item"><img src="./img/Floresta negra.jpg" alt="Floresta negra" loading="lazy" /><div class="item-copy"><h4>Floresta negra</h4><p>Creme floresta negra, creme belga, farofa de brownie, blueberries, hortelã, algodão-doce e névoa da floresta.</p><strong>R$ 52,00</strong></div></article>
+            <article class="menu-item"><img src="./img/Sopro de Dragão.jpg" alt="Sopro de Dragão" loading="lazy" /><div class="item-copy"><h4>Sopro de Dragão</h4><p>Sobremesa flamejante de chocolate, creme e especiarias da casa.</p><strong>R$ 39,00</strong></div></article>
+            <article class="menu-item"><img src="./img/O Misterioso p'Odin de Hidromel.jpg" alt="O Misterioso p’Odin de Hidromel" loading="lazy" /><div class="item-copy"><h4>O Misterioso p’Odin de Hidromel</h4><p>Pudim cremoso da casa finalizado com hidromel.</p><strong>R$ 22,00</strong></div></article>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reservas" class="parchment-section">
+    <div class="section-inner">
+      <div class="section-title"><img src="./img/textura madeira borda.jpeg" alt="" /><h2>Reservas</h2></div>
+      <div class="intro">
+        <h3>Reúna seu clã e viva esta aventura</h3>
+        <p>Escolha o ambiente, a data e o horário para o seu banquete. Nossa equipe preparará cada detalhe para recebê-los no reino.</p>
+      </div>
+      <div class="spaces">
+        <article class="space-card"><img src="./img/masmorra.png" alt="Ambiente Masmorra" loading="lazy" /><span>Masmorra</span></article>
+        <article class="space-card"><img src="./img/Interno — Histórico.png" alt="Ambiente Interno — Histórico" loading="lazy" /><span>Interno — Histórico</span></article>
+        <article class="space-card"><img src="./img/Barco Viking.png" alt="Ambiente Barco Viking" loading="lazy" /><span>Barco Viking</span></article>
+        <article class="space-card"><img src="./img/Área Nórdica.png" alt="Ambiente Área Nórdica" loading="lazy" /><span>Área Nórdica</span></article>
+        <article class="space-card"><img src="./img/mercado - tendas.png" alt="Ambiente Mercado — Tendas" loading="lazy" /><span>Mercado — Tendas</span></article>
+        <article class="space-card"><img src="./img/Casa da Bruxa.png" alt="Ambiente Casa da Bruxa" loading="lazy" /><span>Casa da Bruxa</span></article>
+      </div>
+
+      <div class="success-card" role="status" hidden>
+        <span>Reserva enviada</span>
+        <h3>Seu pedido atravessou os portões!</h3>
+        <p>Em breve enviaremos a confirmação e todos os detalhes para o e-mail informado.</p>
+        <button class="medieval-button" type="button" id="new-booking">Fazer outra reserva</button>
+      </div>
+
+      <form class="reservation-form">
+        <h3>Faça sua reserva</h3>
+        <label>Nome<input name="nome" required autocomplete="name" /></label>
+        <label>E-mail<input name="email" type="email" required autocomplete="email" /></label>
+        <label>Dia da reserva<input name="data" type="date" required /></label>
+        <label>Horário
+          <select name="horario" required>
+            <option value="" disabled selected>Escolha</option>
+            <option>18:00</option><option>19:00</option><option>20:30</option><option>21:30</option>
+          </select>
+        </label>
+        <label>Ambiente
+          <select name="ambiente" required>
+            <option value="" disabled selected>Escolha</option>
+            <option>Masmorra</option><option>Interno — Histórico</option><option>Barco Viking</option>
+            <option>Área Nórdica</option><option>Mercado — Tendas</option><option>Casa da Bruxa</option>
+          </select>
+        </label>
+        <label>Número de pessoas<input name="pessoas" type="number" min="1" max="20" required /></label>
+        <button class="medieval-button" type="submit">Concluir reserva</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="contatos" class="parchment-section contacts">
+    <div class="section-inner">
+      <div class="section-title"><img src="./img/textura madeira borda.jpeg" alt="" /><h2>Contatos</h2></div>
+      <div class="intro">
+        <h3>Acompanhe nossas aventuras</h3>
+        <p>Siga nosso Instagram e acompanhe de perto os próximos banquetes, eventos e aventuras. Por nossas terras digitais, compartilhamos momentos especiais e novidades do reino.</p>
+      </div>
+      <a class="contact-collage" href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Visite nosso Instagram">
+        <img src="./img/taverna-medieval-10-anos-2026-destaque.webp" alt="Momentos na Taverna Medieval" />
+      </a>
+      <div class="contact-columns">
+        <div>
+          <h3>Entre em contato</h3>
+          <p>Precisa de informações ou deseja falar com nossa equipe? Escolha a forma mais conveniente.</p>
+          <a class="medieval-button" href="tel:+551141142816">(11) 4114-2816</a>
+          <a class="medieval-button" href="mailto:mensageiro@tavernamedieval.com.br">Enviar mensagem</a>
+        </div>
+        <div>
+          <h3>Trabalhe conosco</h3>
+          <p>Toda grande aventura precisa de bons companheiros. Envie seu currículo e conte-nos como deseja fazer parte do reino.</p>
+          <a href="mailto:rh@tavernamedieval.com.br">rh@tavernamedieval.com.br</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="localizacao" class="wood-section location">
+    <div class="section-inner">
+      <div class="section-title"><img src="./img/textura madeira borda.jpeg" alt="" /><h2>Localização</h2></div>
+      <div class="location-grid">
+        <img src="./img/loc.jpg" alt="Mapa para a Taverna Medieval" />
+        <div>
+          <h3>Encontre o caminho até o reino</h3>
+          <p>Rua Gandavo, 456 — Vila Clementino<br />São Paulo — SP</p>
+          <p>Telefone: (11) 4114-2816<br />mensageiro@tavernamedieval.com.br</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img class="footer-logo" src="./img/logo taverna menor.png" alt="Taverna Medieval" />
+  <div class="footer-links">
+    <a href="https://instagram.com" target="_blank" rel="noreferrer"> <img src="./img/Vector.png" alt="" /><span>Instagram</span></a>
+    <a href="https://wa.me/551141142816" target="_blank" rel="noreferrer"> <img src="./img/Vector (1).png" alt="" /><span>Whatsapp</span></a>
+    <a href="mailto:mensageiro@tavernamedieval.com.br"><img src="./img/Vector (2).png" alt="" /><span>E-mail</span></a>
+    <a href="#localizacao"><img src="./img/Vector (3).png" alt="" /><span>Localização</span></a>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
